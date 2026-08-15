@@ -1,0 +1,6 @@
+warehouse_id,warehouse_name,city,capacity_units,avg_daily_orders
+WH-1,Powai DS,Mumbai,8624,1258
+WH-2,Andheri DS,Mumbai,13417,485
+WH-3,Bandra DS,Mumbai,12582,1097
+WH-4,Malad DS,Mumbai,11072,601
+WH-5,Chembur DS,Mumbai,11031,494
